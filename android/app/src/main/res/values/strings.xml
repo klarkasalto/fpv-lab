@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FPV Lab</string>
+    <string name="title_activity_main">FPV Lab</string>
+    <string name="package_name">com.neurolab.fpvlab</string>
+    <string name="custom_url_scheme">com.neurolab.fpvlab</string>
+</resources>

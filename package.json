@@ -1,0 +1,16 @@
+{
+  "name": "fpv-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Офлайн-курс по устройству и безопасной сборке FPV-моделей для хобби",
+  "dependencies": {
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/cli": "^8.5.2",
+    "@capacitor/core": "^8.5.2"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "android:sync": "cap sync android",
+    "android:build": "powershell -ExecutionPolicy Bypass -File .\\build.ps1"
+  }
+}
